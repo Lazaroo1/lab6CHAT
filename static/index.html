@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="app">
+    <header id="topbar">
+      <div id="status-dot"></div>
+      <span>Chatio</span>
+    </header>
+
+    <ul id="messages"></ul>
+
+    <div id="inputArea">
+      <input
+        id="message"
+        maxlength="140"
+        placeholder="Write message..."
+        autocomplete="off"
+      />
+      <span id="counter">0 / 140</span>
+      <button id="send">➤</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
